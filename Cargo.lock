@@ -3,7 +3,7 @@
 version = 4
 
 [[package]]
-name = "asetui"
+name = "aseprite-parser"
 version = "0.1.0"
 dependencies = [
  "nom",

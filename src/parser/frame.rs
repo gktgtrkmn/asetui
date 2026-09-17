@@ -1,8 +1,8 @@
+use nom::multi::count;
 use nom::IResult;
 use nom::Parser;
-use nom::multi::count;
 
-use crate::parser::chunk::{AsepriteChunk, parse_aseprite_chunk};
+use crate::parser::chunk::{parse_aseprite_chunk, AsepriteChunk};
 use crate::parser::primitives::{DWORD, WORD};
 use crate::parser::{parse_dword, parse_magic_word, parse_word, skip_bytes};
 

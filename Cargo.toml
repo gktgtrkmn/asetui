@@ -1,7 +1,14 @@
 [package]
-name = "asetui"
+name = "aseprite-parser"
 version = "0.1.0"
 edition = "2024"
+description = "A lazy, zero-copy parser for the Aseprite (.aseprite/.ase) file format"
+license = "MIT"
+keywords = ["aseprite", "parser", "pixel-art", "sprite", "nom"]
+categories = ["parser-implementations", "graphics"]
+
+[lib]
+name = "aseprite_parser"
 
 [dependencies]
 nom = "8.0.0"
